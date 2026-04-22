@@ -1,0 +1,21 @@
+.claude/
+*venv*/
+*.keras
+
+# Secrets / local environment
+.env
+**/.env
+
+# Python cache/bytecode
+__pycache__/
+*.pyc
+
+# Generated MFA / alignment outputs (very large)
+output/
+output.zip
+
+# TensorFlow SavedModel exports (large binaries)
+*.pb
+variables/
+*.data-*
+*.index
